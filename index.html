@@ -1,0 +1,59 @@
+<!--
+
+========================================================
+
+じゃんけんゲームRockScissorPaper
+Programed by fordforest
+
+index.html
+
+
+========================================================
+
+-----------------------メモ-----------------------------
+
+
+
+
+--------------------------------------------------------
+
+-->
+
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>じゃんけんゲームRockScissorPaper</title>
+        <link rel="stylesheet" href="common/css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>じゃんけんゲーム RSP</h1>
+        </header>
+            <!-- ゲーム画面 -->
+            <section id="gameMain">
+                <canvas id="gameScreen" width="512" height="512"></canvas>
+                <div id="selectButtons">
+                    <button id="rockButton"><img src="picture/rock.png" alt="グー"></button>
+                    <button id="scissorButton"><img src="picture/scissor.png" alt="チョキ"></button>
+                    <button id="paperButton"><img src="picture/paper.png" alt="パー"></button>
+                </div>
+                <div id="utilButtons">
+                    <button id="nextButton">つぎへ</button>
+                </div>
+                <div id="restartButtons">
+                    <button id="restartButton">もういちどあそぶ</button>
+                </div>
+            </section>
+            <!-- スクリプト -->
+            <script src="common/js/screen.js"></script><!-- 画面（DOM）設定 -->
+            <script src="common/js/global.js"></script><!-- グローバル変数 -->
+            <script src="common/js/draw.js"></script><!-- 描画関係 -->
+            <script src="common/js/judge.js"></script><!-- 勝敗判定 -->
+            <script src="common/js/input.js"></script><!-- 入力関係 -->
+            <script src="common/js/main.js"></script><!-- プログラム本体 -->
+        <footer>
+            <h2>グー・チョキ・パーをえらんでじゃんけんポン！</h2>
+        </footer>
+    </body>
+</html>
